@@ -163,9 +163,9 @@ Tutorial 1 可靠消息组件使用（上游）
         <property name="rabbitTemplate" ref="template"/>
     </bean>
     
-## 步骤三：使用 pikadata 安全机制
+## 步骤三：使用 pikadata 安全机制 使用
 
-
+可参见：[https://github.com/knightliao/pikaQ/wiki/Tutorial2](https://github.com/knightliao/pikaQ/wiki/Tutorial2)
     
 ## 步骤四：业务代码 ##
 

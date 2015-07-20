@@ -1,4 +1,4 @@
-Tutorial 2 PikaQ安全机制
+Tutorial 2 PikaQ安全机制配置
 =======
 
 为了实现事务的一致性，PikaQ需要额外的一些简单设置。目前的解决方案是 使用 PikaData。
